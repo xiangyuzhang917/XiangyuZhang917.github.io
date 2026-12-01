@@ -206,6 +206,21 @@
       "language": "English",
       "fluency": "Fluent",
       "icon": ""
+    },
+    {
+      "language": "Spanish",
+      "fluency": "Beginner",
+      "icon": ""
+    },
+    {
+      "language": "French",
+      "fluency": "Beginner",
+      "icon": ""
+    },
+    {
+      "language": "High Valyrian",
+      "fluency": "Hoping to learn when time allows",
+      "icon": ""
     }
   ],
   "interests": [],
