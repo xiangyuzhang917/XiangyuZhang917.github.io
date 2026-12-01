@@ -1,19 +1,19 @@
 ---
 layout: about
-title: home
+title: Home
 permalink: /
 subtitle: PhD Student, <a href='https://www.pengliugroup.com/'>Liu Group</a>, Department of Chemistry, University of Pittsburgh
 
 hero: true
 tagline: embrace possibility
 hero_links:
-  - title: about me
+  - title: About me
     url: /about/
-  - title: publications
+  - title: Publications
     url: /publications/
   - title: CV
     url: /cv/
-  - title: teaching
+  - title: Teaching
     url: /teaching/
 
 selected_papers: true # includes a list of papers marked as "selected={true}"

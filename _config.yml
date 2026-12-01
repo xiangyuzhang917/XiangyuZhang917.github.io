@@ -7,7 +7,7 @@ first_name: Xiangyu
 middle_name:
 last_name: Zhang (Jack)
 contact_note: >
-  Email is the best way to reach me.
+  <a href="mailto:xiz351@pitt.edu">Email</a> is the best way to reach me.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   PhD student in the Liu Group, Department of Chemistry, University of Pittsburgh. Computational chemistry × machine learning.
 footer_text: >

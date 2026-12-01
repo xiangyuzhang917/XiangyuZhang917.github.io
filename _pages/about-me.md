@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about me
+title: About me
 permalink: /about/
 nav: true
 nav_order: 1
