@@ -15,10 +15,10 @@ nav_order: 2
 .pub-note { font-size: .9rem; color: var(--global-text-color-light); }
 </style>
 
-<h3>Preprints and submitted manuscripts</h3>
+<h3>Accepted</h3>
 
 <div class="pub">
-  <p><span class="pub-n">8.</span> &ldquo;Chain Selectivity Control Towards ppm-Level Compatibilization for Recycling of Mixed Polyolefins&rdquo; Z. Hu†, H. Zhao†, <strong>X. Zhang</strong>†, E. Anglou, W. Adair, K. Johnson, J. Price, P. J. Pellechia, A. Sulimov, M. Stefik, J. Chen, J. J. Locklin, P. M. Stathatou, P. Liu, C. Tang. <em>Manuscript under review at Science</em>.</p>
+  <p><span class="pub-n">8.</span> &ldquo;Chain Selectivity Control Towards ppm-Level Compatibilization for Recycling of Mixed Polyolefins&rdquo; Z. Hu†, H. Zhao†, <strong>X. Zhang</strong>†, E. Anglou, W. Adair, K. Johnson, J. Price, P. J. Pellechia, A. Sulimov, M. Stefik, J. Chen, J. J. Locklin, P. M. Stathatou, P. Liu, C. Tang. <em>Science</em>, accepted.</p>
 </div>
 
 <h3>2026</h3>
