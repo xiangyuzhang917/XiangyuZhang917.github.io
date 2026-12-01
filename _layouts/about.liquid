@@ -4,10 +4,22 @@ layout: default
 <div class="post">
   <article>
     {% if page.hero %}
-      <div class="home-hero">
-        <img src="{{ '/assets/img/logo-transparent.svg' | relative_url }}" alt="Entropy logo" width="520" height="520">
-        <p class="tagline">{{ page.tagline }}</p>
+      <div class="home-hero" tabindex="0">
+        <img class="hero-img" src="{{ '/assets/img/logo-transparent.svg' | relative_url }}" alt="Entropy logo" width="520" height="520">
+        <div class="hero-caption">
+          <p class="tagline">{{ page.tagline }}</p>
+          <nav class="hero-links" aria-label="Main sections">
+            {% for l in page.hero_links %}
+              <a href="{{ l.url | relative_url }}" style="--i: {{ forloop.index0 }}">{{ l.title }}</a>
+            {% endfor %}
+          </nav>
+        </div>
       </div>
+      <script>
+        document.querySelector('.home-hero').addEventListener('click', function (e) {
+          if (!e.target.closest('a')) this.classList.toggle('open');
+        });
+      </script>
     {% endif %}
 
     {% if page.profile %}

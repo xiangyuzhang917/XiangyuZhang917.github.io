@@ -6,6 +6,15 @@ subtitle: PhD Student, <a href='https://www.pengliugroup.com/'>Liu Group</a>, De
 
 hero: true
 tagline: embrace possibility
+hero_links:
+  - title: about me
+    url: /about/
+  - title: publications
+    url: /publications/
+  - title: CV
+    url: /cv/
+  - title: teaching
+    url: /teaching/
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
