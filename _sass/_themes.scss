@@ -159,3 +159,20 @@ html[data-theme-setting="light"] {
     display: block;
   }
 }
+// Custom: deep-blue background with white text (always on)
+:root {
+  color-scheme: dark;
+  --global-bg-color: #0b1f3a;
+  --global-code-bg-color: #12294a;
+  --global-text-color: #ffffff;
+  --global-text-color-light: #c5d3e8;
+  --global-theme-color: #7cc4ff;
+  --global-hover-color: #a8d8ff;
+  --global-hover-text-color: #0b1f3a;
+  --global-footer-bg-color: #081629;
+  --global-footer-text-color: #c5d3e8;
+  --global-footer-link-color: #ffffff;
+  --global-divider-color: rgba(255, 255, 255, 0.18);
+  --global-card-bg-color: #12294a;
+  --global-newsletter-bg-color: #12294a;
+}
