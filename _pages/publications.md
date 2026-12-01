@@ -61,4 +61,3 @@ nav_order: 2
 <div class="pub">
   <p><span class="pub-n">1.</span> &ldquo;<a href="https://doi.org/10.1002/anie.202218179">Electrooxidative Activation of B–B Bond in B<sub>2</sub>cat<sub>2</sub>: Access to gem-Diborylalkanes via Paired Electrolysis</a>&rdquo; Bingbing Wang, <strong>Xiangyu Zhang</strong>, Yangmin Cao, Long Zou, Xiaotian Qi*, Qingquan Lu*. <em>Angew. Chem. Int. Ed.</em> <strong>2023</strong>, <em>62</em>, e202218179. <a href="https://doi.org/10.1002/anie.202218179">doi:10.1002/anie.202218179</a></p>
 </div>
-
