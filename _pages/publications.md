@@ -11,7 +11,7 @@ nav_order: 2
 .pub { margin: 0 0 1.6rem 0; }
 .pub p { margin-bottom: .5rem; }
 .pub-n { font-weight: 600; margin-right: .3rem; }
-.pub-img { max-width: 100%; max-height: 220px; display: block; margin-top: .4rem; }
+.pub-img { display: block; width: 100%; max-width: 520px; height: 220px; object-fit: contain; margin: .6rem auto 0; padding: 6px; background: #fff; border-radius: 8px; }
 .pub-note { font-size: .9rem; color: var(--global-text-color-light); }
 </style>
 
